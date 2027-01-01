@@ -1,21 +1,26 @@
 ** EC4-ReaLearn-Reaper **
-Example mappings for using Faderfox EC4 as a 14-bit MIDI-controller in Reaper with Helgoboss's ReaLearn-plugin.
+
+Example mappings for using *Faderfox EC4* as a 14-bit MIDI-controller in *Reaper* with Helgoboss's *ReaLearn*-plugin.
 
 
 **-------------------------------**
+
 03.01.2024 - Martin Torvik Langerød
+
 **-------------------------------**
 
 Here are the files you need in order to use Faderfox EC4 as a 14-bit MIDI controller in Reaper, utilizing ReaLearn (by Helgoboss):
 
-1) The .syx-file must to be loaded / sent to the FaderFox EC4 through the online editor
-(use Google Chrome and find the appropriate link here: https://faderfox.de/ec4.html)
+1) The *.syx*-file must to be loaded / sent to the FaderFox EC4 through the online editor
+(use Google Chrome and find the appropriate link [here](https://faderfox.de/ec4.html).
 
-2) The .json-file must be loaded into ReaLearn on a track in your project. Save it as a preset in your startup template, and the controller is ready for use without any hassle. 
+2) The *.json*-file must be loaded into ReaLearn on a track in your project. Save it as a preset in your startup template, and the controller is ready for use without any hassle. 
 
 
 **------------------------**
+
 General instructions / info: 
+
 **------------------------**
 
 On the Faderfox EC4, only Setup 1 (SE01) is used.
@@ -30,7 +35,9 @@ All controls are configured to send 14-bit MIDI, so you have over 16000 values f
 
 
 **-----**
+
 MAPPINGS
+
 **-----**
 
 The mappings are as follows: 
@@ -87,10 +94,11 @@ Encoder 16: Sets volume of selected tracks, push to toggle 0 / -inf.
 
 
 **--**
+
 NOTES
+
 **--**
 
 I have struggled and tested a lot with the different feedback and takeover-settings, and I am still not 100% confident I have settled on the correct settings. But it works pretty well now, no major issues (just the occasional jump/glitch when switching directions or doing fast control changes). 
 
-Make sure to make donations to Helgoboss for his amazing work with ReaLearn! 
-https://www.helgoboss.org/projects/realearn/
+Make sure to make donations to Helgoboss for his amazing work with [ReaLearn](https://www.helgoboss.org/projects/realearn/)!
