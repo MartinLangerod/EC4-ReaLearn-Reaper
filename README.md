@@ -1,13 +1,15 @@
-**EC4-ReaLearn-Reaper**
+# **EC4-ReaLearn-Reaper**
 
 Example mappings for using *Faderfox EC4* as a 14-bit MIDI-controller in *Reaper* with Helgoboss's *ReaLearn*-plugin.
 
 *Created 03.01.2024 - by Martin Torvik Langerød*  
 
 
-**--------------------------**  
+
+   
+**---------------------------**  
 **General instructions / info**  
-**--------------------------**
+**---------------------------**
 
 Here are the files you need in order to use *Faderfox EC4* as a 14-bit MIDI controller in *Reaper*, utilizing *ReaLearn* (by Helgoboss):
 
@@ -28,9 +30,10 @@ Channel 9-16 is used for the push buttons, corresponding to the mappings on chan
 All controls are configured to send 14-bit MIDI, so you have over 16000 values from lowest to highest parameter value. 
 
 
-**-----------**  
+   
+**------------**  
 **MAPPINGS**  
-**-----------**
+**------------**
 
 The mappings are as follows: 
 
@@ -74,21 +77,22 @@ The mappings are as follows:
 - KNTK: push buttons toggles between two very arbitrary values, should be adjusted. 
 - MCRO: unmapped, intended for macro plugin / script - must be mapped.
 
-*Group 16 (MSTR) is a bit complex and very much adapted to my workflow:* 
-Encoder 1-8 (outside Reaper/ReaLearn): interface controls (I/O levels, 48V etc. via OSC) 
-Encoder 9: Browse through FXs on selected track, push to close.
-Encoder 10: Turn to bypass all FX on selected track, push to solo
-Encoder 11: Adjusts volume for my Reverb FX bus named "Reverbs", push to toggle 0 / -inf. 
-Encoder 12: Sets pan of selected tracks, push to reset to center.
-Encoder 13: Turn to toggle metronome on/off, press to record/stop. 
-Encoder 14: Set project tempo (integers), toggle resets to 120. 
-Encoder 15: Track selection (scroll), push to arm/unarm.
-Encoder 16: Sets volume of selected tracks, push to toggle 0 / -inf.
+*Group 16 (MSTR) is a bit complex and very much adapted to my workflow:*  
+Encoder 1-8 (outside Reaper/ReaLearn): interface controls (I/O levels, 48V etc. via OSC)  
+Encoder 9: Browse through FXs on selected track, push to close.  
+Encoder 10: Turn to bypass all FX on selected track, push to solo  
+Encoder 11: Adjusts volume for my Reverb FX bus named "Reverbs", push to toggle 0 / -inf.  
+Encoder 12: Sets pan of selected tracks, push to reset to center.  
+Encoder 13: Turn to toggle metronome on/off, press to record/stop.  
+Encoder 14: Set project tempo (integers), toggle resets to 120.  
+Encoder 15: Track selection (scroll), push to arm/unarm.  
+Encoder 16: Sets volume of selected tracks, push to toggle 0 / -inf.  
+   
 
 
-**------**  
+**--------**  
 ***NOTES***  
-**------**
+**--------**
 
 I have struggled and tested a lot with the different feedback and takeover-settings, and I am still not 100% confident I have settled on the correct settings. But it works pretty well now, no major issues (just the occasional jump/glitch when switching directions or doing fast control changes). 
 
