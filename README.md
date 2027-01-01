@@ -1,15 +1,15 @@
-** EC4-ReaLearn-Reaper **
+**EC4-ReaLearn-Reaper**
 
 Example mappings for using *Faderfox EC4* as a 14-bit MIDI-controller in *Reaper* with Helgoboss's *ReaLearn*-plugin.
 
+*Created 03.01.2024 - by Martin Torvik Langerød*  
 
-**-------------------------------**
 
-03.01.2024 - Martin Torvik Langerød
+**--------------------------**  
+**General instructions / info**  
+**--------------------------**
 
-**-------------------------------**
-
-Here are the files you need in order to use Faderfox EC4 as a 14-bit MIDI controller in Reaper, utilizing ReaLearn (by Helgoboss):
+Here are the files you need in order to use *Faderfox EC4* as a 14-bit MIDI controller in *Reaper*, utilizing *ReaLearn* (by Helgoboss):
 
 1) The *.syx*-file must to be loaded / sent to the FaderFox EC4 through the online editor
 (use Google Chrome and find the appropriate link [here](https://faderfox.de/ec4.html).
@@ -17,13 +17,7 @@ Here are the files you need in order to use Faderfox EC4 as a 14-bit MIDI contro
 2) The *.json*-file must be loaded into ReaLearn on a track in your project. Save it as a preset in your startup template, and the controller is ready for use without any hassle. 
 
 
-**------------------------**
-
-General instructions / info: 
-
-**------------------------**
-
-On the Faderfox EC4, only Setup 1 (SE01) is used.
+On the *Faderfox EC4*, only Setup 1 (SE01) is used.
 
 In a setup, there are 16 groups (1-16). 
 Group 1 and 2 use CC 0–15 and CC 16-31 on MIDI channel 1
@@ -34,17 +28,15 @@ Channel 9-16 is used for the push buttons, corresponding to the mappings on chan
 All controls are configured to send 14-bit MIDI, so you have over 16000 values from lowest to highest parameter value. 
 
 
-**-----**
-
-MAPPINGS
-
-**-----**
+**-----------**  
+**MAPPINGS**  
+**-----------**
 
 The mappings are as follows: 
 
-ROTARY ENCODERS: 
+***ROTARY ENCODERS***: 
 
-Groups 1-15: 
+*Groups 1-15*: 
 - Vol (Volume for the 16 first tracks)
 - Pan (Pan for the 16 first tracks)
 - EQ (Amp, freq. and Q for 4-bands + freq. for LPF+HPF + amp. for Low+High Shelf)
@@ -62,9 +54,10 @@ Groups 1-15:
 - KNTK Controls for open instance of NI Kontakt, parameter 0-15. Should be mapped.)
 - MCRO (unmapped, intended for macro plugin / script - must be mapped)
 
-PUSH ENCODERS:
 
-Groups 1-15: 
+***PUSH ENCODERS***:
+
+*Groups 1-15*: 
 - Vol: push button toggles volume between 0 dB and -inf dB
 - Pan: push button reset pan to center. 
 - EQ: push button resets amp to 0., freq and Q to evenly spread/balanced values. 
@@ -81,7 +74,7 @@ Groups 1-15:
 - KNTK: push buttons toggles between two very arbitrary values, should be adjusted. 
 - MCRO: unmapped, intended for macro plugin / script - must be mapped.
 
-Group 16 (MSTR) is a bit complex and very much adapted to my workflow: 
+*Group 16 (MSTR) is a bit complex and very much adapted to my workflow:* 
 Encoder 1-8 (outside Reaper/ReaLearn): interface controls (I/O levels, 48V etc. via OSC) 
 Encoder 9: Browse through FXs on selected track, push to close.
 Encoder 10: Turn to bypass all FX on selected track, push to solo
@@ -93,11 +86,9 @@ Encoder 15: Track selection (scroll), push to arm/unarm.
 Encoder 16: Sets volume of selected tracks, push to toggle 0 / -inf.
 
 
-**--**
-
-NOTES
-
-**--**
+**------**  
+***NOTES***  
+**------**
 
 I have struggled and tested a lot with the different feedback and takeover-settings, and I am still not 100% confident I have settled on the correct settings. But it works pretty well now, no major issues (just the occasional jump/glitch when switching directions or doing fast control changes). 
 
